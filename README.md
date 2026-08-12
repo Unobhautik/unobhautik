@@ -29,7 +29,7 @@
 ```python
 class BhautikPrajapati:
     location     = "Ahmedabad, India 🇮🇳"
-    role         = "AI/ML Engineer @ Zymr Systems"
+    role         = "AI Engineers @3E"
     experience   = "2+ years in production AI systems"
 
     llms         = ["Llama 3", "Mistral 7B", "Claude", "OpenAI GPT", "Azure OpenAI"]
