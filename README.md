@@ -1,179 +1,132 @@
 <div align="center">
 
-```
-██████╗ ██╗  ██╗ █████╗ ██╗   ██╗████████╗██╗██╗  ██╗
-██╔══██╗██║  ██║██╔══██╗██║   ██║╚══██╔══╝██║██║ ██╔╝
-██████╔╝███████║███████║██║   ██║   ██║   ██║█████╔╝ 
-██╔══██╗██╔══██║██╔══██║██║   ██║   ██║   ██║██╔═██╗ 
-██████╔╝██║  ██║██║  ██║╚██████╔╝   ██║   ██║██║  ██╗
-╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚═╝╚═╝  ╚═╝
-```
+<a href="https://bhautik-ai.vercel.app">
+  <img src="https://bhautik-ai.vercel.app/opengraph-image" alt="Bhautik Prajapati, AI engineer. I build AI that people actually use." width="100%" />
+</a>
 
-### `// AI Application Developer · Generative AI · LLMs · Agentic Systems`
+<br />
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Building+production-grade+GenAI+systems+%F0%9F%A4%96;RAG+Pipelines+%7C+Agentic+Workflows+%7C+LLM+Integration;Llama+3+%7C+Mistral+7B+%7C+Claude+%7C+OpenAI;FastAPI+%7C+LangChain+%7C+Haystack+%7C+spaCy;Coffee+%E2%86%92+Code+%E2%86%92+Deploy+%E2%98%95)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=FF4D00&center=true&vCenter=true&width=620&lines=AI+Engineer+%40+Zymr+Systems;RAG+pipelines+%C2%B7+Agentic+workflows+%C2%B7+LLM+apps;Python+%C2%B7+FastAPI+%C2%B7+LangChain+%C2%B7+Haystack;Shipping+AI+that+people+actually+use." alt="AI Engineer at Zymr Systems. RAG pipelines, agentic workflows, LLM apps." />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0f?style=for-the-badge&logo=vercel&logoColor=c4b5fd)](https://bhautik-prajapati-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0f?style=for-the-badge&logo=linkedin&logoColor=93c5fd)](https://linkedin.com/in/bhautik-prajapati)
-[![Email](https://img.shields.io/badge/Email-0a0a0f?style=for-the-badge&logo=gmail&logoColor=f9a8d4)](mailto:bhautik1980@gmail.com)
-[![Twitter](https://img.shields.io/badge/Twitter-0a0a0f?style=for-the-badge&logo=x&logoColor=e2e8f0)](https://x.com/unobhautik)
+<br /><br />
 
-![Profile Views](https://komarev.com/ghpvc/?username=unobhautik&color=7c3aed&style=flat-square&label=PROFILE+VIEWS)
+<a href="https://bhautik-ai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-121211?style=for-the-badge&logo=vercel&logoColor=FF4D00" alt="Portfolio" /></a>&nbsp;<a href="https://linkedin.com/in/bhautik-prajapati"><img src="https://img.shields.io/badge/LinkedIn-121211?style=for-the-badge&logo=linkedin&logoColor=FF4D00" alt="LinkedIn" /></a>&nbsp;<a href="mailto:bhautik1980@gmail.com"><img src="https://img.shields.io/badge/Email-121211?style=for-the-badge&logo=gmail&logoColor=FF4D00" alt="Email" /></a>&nbsp;<a href="https://x.com/unobhautik"><img src="https://img.shields.io/badge/X-121211?style=for-the-badge&logo=x&logoColor=FF4D00" alt="X" /></a>&nbsp;<a href="https://bhautik-ai.vercel.app/Bhautik_Prajapati_AI_Engineer_Resume.pdf"><img src="https://img.shields.io/badge/Resume-FF4D00?style=for-the-badge&logo=readdotcv&logoColor=121211" alt="Resume" /></a>
 
 </div>
 
----
+<br />
 
-## `> whoami`
+## About me
+
+I'm an AI engineer in Ahmedabad, India. For the past 2+ years I've built LLM systems that run in production: retrieval pipelines, multi-agent workflows, and the APIs and interfaces around them.
 
 ```python
-class BhautikPrajapati:
-    location     = "Ahmedabad, India 🇮🇳"
-    role         = "AI Engineers @3E"
-    experience   = "2+ years in production AI systems"
-
-    llms         = ["Llama 3", "Mistral 7B", "Claude", "OpenAI GPT", "Azure OpenAI"]
-    rag_stack    = ["LangChain", "Haystack", "FAISS", "Pinecone", "Agno AI"]
-    backend      = ["Python", "FastAPI", "Node.js", "Django", "REST APIs"]
-    frontend     = ["React.js", "Next.js", "Redux", "TailwindCSS"]
-    cloud        = ["Azure AI Studio", "AWS Bedrock", "GCP", "Docker"]
-
-    currently    = "Building multi-agent orchestration systems"
-    ask_me_about = "RAG pipelines, LLM integration, agentic workflows"
-    fun_fact     = "I turn ☕ into production-grade AI by night"
+class Bhautik:
+    role        = "AI Engineer @ Zymr Systems"
+    location    = "Ahmedabad, India"
+    focus       = ["RAG pipelines", "Agentic workflows", "LLM integration"]
+    currently   = "Building multi-agent orchestration systems"
+    ask_me      = "Retrieval quality, evals, and getting LLMs into production"
 ```
 
----
+<br />
 
-## `> tech_stack --verbose`
-
-<div align="center">
-
-### 🧠 GenAI & LLMs
-![Llama](https://img.shields.io/badge/Llama_3-0a0a0f?style=flat-square&logoColor=c4b5fd&color=1e0a4e&labelColor=2e1065)
-![Mistral](https://img.shields.io/badge/Mistral_7B-0a0a0f?style=flat-square&color=1e0a4e&labelColor=2e1065)
-![Claude](https://img.shields.io/badge/Anthropic_Claude-0a0a0f?style=flat-square&logo=anthropic&logoColor=c4b5fd&color=1e0a4e&labelColor=2e1065)
-![OpenAI](https://img.shields.io/badge/OpenAI-0a0a0f?style=flat-square&logo=openai&logoColor=c4b5fd&color=1e0a4e&labelColor=2e1065)
-![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0a0a0f?style=flat-square&logo=microsoftazure&logoColor=c4b5fd&color=1e0a4e&labelColor=2e1065)
-
-### 🔗 RAG & Agentic Workflows
-![LangChain](https://img.shields.io/badge/LangChain-0a0a0f?style=flat-square&color=0a1e4e&labelColor=1e3a7e)
-![Haystack](https://img.shields.io/badge/Haystack-0a0a0f?style=flat-square&color=0a1e4e&labelColor=1e3a7e)
-![spaCy](https://img.shields.io/badge/spaCy-0a0a0f?style=flat-square&color=0a1e4e&labelColor=1e3a7e)
-![FAISS](https://img.shields.io/badge/FAISS-0a0a0f?style=flat-square&color=0a1e4e&labelColor=1e3a7e)
-![Pinecone](https://img.shields.io/badge/Pinecone-0a0a0f?style=flat-square&color=0a1e4e&labelColor=1e3a7e)
-![Agno AI](https://img.shields.io/badge/Agno_AI-0a0a0f?style=flat-square&color=0a1e4e&labelColor=1e3a7e)
-
-### ⚙️ Backend & APIs
-![Python](https://img.shields.io/badge/Python-0a0a0f?style=flat-square&logo=python&logoColor=86efac&color=0a2e1a&labelColor=14532d)
-![FastAPI](https://img.shields.io/badge/FastAPI-0a0a0f?style=flat-square&logo=fastapi&logoColor=86efac&color=0a2e1a&labelColor=14532d)
-![Node.js](https://img.shields.io/badge/Node.js-0a0a0f?style=flat-square&logo=nodedotjs&logoColor=86efac&color=0a2e1a&labelColor=14532d)
-![Django](https://img.shields.io/badge/Django-0a0a0f?style=flat-square&logo=django&logoColor=86efac&color=0a2e1a&labelColor=14532d)
-
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React.js-0a0a0f?style=flat-square&logo=react&logoColor=38bdf8&color=0a1e38&labelColor=1e3a5f)
-![Next.js](https://img.shields.io/badge/Next.js-0a0a0f?style=flat-square&logo=nextdotjs&logoColor=38bdf8&color=0a1e38&labelColor=1e3a5f)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a0f?style=flat-square&logo=tailwindcss&logoColor=38bdf8&color=0a1e38&labelColor=1e3a5f)
-![Redux](https://img.shields.io/badge/Redux-0a0a0f?style=flat-square&logo=redux&logoColor=38bdf8&color=0a1e38&labelColor=1e3a5f)
-
-### ☁️ Cloud & Infra
-![Azure](https://img.shields.io/badge/Azure-0a0a0f?style=flat-square&logo=microsoftazure&logoColor=fcd34d&color=2e1a0a&labelColor=4a2e0a)
-![AWS](https://img.shields.io/badge/AWS_Bedrock-0a0a0f?style=flat-square&logo=amazonaws&logoColor=fcd34d&color=2e1a0a&labelColor=4a2e0a)
-![Docker](https://img.shields.io/badge/Docker-0a0a0f?style=flat-square&logo=docker&logoColor=fcd34d&color=2e1a0a&labelColor=4a2e0a)
-![GCP](https://img.shields.io/badge/GCP-0a0a0f?style=flat-square&logo=googlecloud&logoColor=fcd34d&color=2e1a0a&labelColor=4a2e0a)
-
-</div>
-
----
-
-## `> ls ./projects`
+## Tech stack
 
 <table>
-<tr>
-<td width="50%">
-
-### 🤖 Multi-Agent AI Travel Planner
-Architected a multi-agent GenAI system with specialized agents for location discovery, itinerary planning, flight search & hotel booking using Agno AI. Llama 3 / Mistral 7B as fallback models for cost optimization.
-
-`Python` `Agno AI` `LangChain` `Llama 3` `FastAPI`
-
-</td>
-<td width="50%">
-
-### 📄 Document Intelligence & Q&A System
-End-to-end document-intelligence pipeline: Haystack retrieval + spaCy NLP pre-processing → XML ingestion → FAISS vector embeddings → FastAPI real-time semantic search.
-
-`Haystack` `spaCy` `FAISS` `FastAPI` `XML`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🏀 Basketball Outcome Predictor
-XGBoost model on historical NBA data with Optuna hyperparameter tuning. Deployed as a FastAPI REST endpoint with real-time inference and monitoring.
-
-`XGBoost` `Optuna` `FastAPI` `Python`
-
-</td>
-<td width="50%">
-
-### 🎙️ Speech Intent Recognition System
-Real-time voice command classification pipeline using audio-feature extraction + NLP for accurate intent classification from unstructured voice input.
-
-`Python` `FastAPI` `Audio ML` `NLP`
-
-</td>
-</tr>
+  <tr>
+    <td width="170"><b>LLMs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Llama_3-121211?style=flat-square&logo=meta&logoColor=FF4D00" alt="Llama 3" />
+      <img src="https://img.shields.io/badge/Mistral_7B-121211?style=flat-square&logo=mistralai&logoColor=FF4D00" alt="Mistral 7B" />
+      <img src="https://img.shields.io/badge/Claude-121211?style=flat-square&logo=anthropic&logoColor=FF4D00" alt="Claude" />
+      <img src="https://img.shields.io/badge/OpenAI-121211?style=flat-square&logo=openai&logoColor=FF4D00" alt="OpenAI" />
+      <img src="https://img.shields.io/badge/Azure_OpenAI-121211?style=flat-square&logo=microsoftazure&logoColor=FF4D00" alt="Azure OpenAI" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>RAG &amp; agents</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangChain-121211?style=flat-square&logo=langchain&logoColor=FF4D00" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Haystack-121211?style=flat-square" alt="Haystack" />
+      <img src="https://img.shields.io/badge/Agno_AI-121211?style=flat-square" alt="Agno AI" />
+      <img src="https://img.shields.io/badge/FAISS-121211?style=flat-square&logo=meta&logoColor=FF4D00" alt="FAISS" />
+      <img src="https://img.shields.io/badge/Pinecone-121211?style=flat-square" alt="Pinecone" />
+      <img src="https://img.shields.io/badge/spaCy-121211?style=flat-square&logo=spacy&logoColor=FF4D00" alt="spaCy" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,fastapi,django,nodejs&theme=dark" alt="Python, FastAPI, Django, Node.js" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux&theme=dark" alt="React, Next.js, Tailwind CSS, Redux" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; infra</b></td>
+    <td><img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker&theme=dark" alt="Azure, AWS, GCP, Docker" /></td>
+  </tr>
 </table>
 
----
+<br />
 
-## `> git stats`
+## Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Multi-agent travel planner</h3>
+      <p>Specialised agents for places, itineraries, flights and hotels, built on Agno AI. Llama 3 and Mistral 7B act as cheaper fallback models.</p>
+      <p><code>Python</code> <code>Agno AI</code> <code>LangChain</code> <code>FastAPI</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Document Q&amp;A system</h3>
+      <p>XML ingestion, spaCy pre-processing, FAISS embeddings and Haystack retrieval, served as real-time semantic search over FastAPI.</p>
+      <p><code>Haystack</code> <code>spaCy</code> <code>FAISS</code> <code>FastAPI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Basketball outcome predictor</h3>
+      <p>XGBoost trained on historical NBA data and tuned with Optuna, deployed as a FastAPI endpoint for real-time predictions.</p>
+      <p><code>XGBoost</code> <code>Optuna</code> <code>FastAPI</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Speech intent recognition</h3>
+      <p>Real-time voice command classification: audio feature extraction plus NLP to pull intent out of unstructured speech.</p>
+      <p><code>Python</code> <code>Audio ML</code> <code>NLP</code> <code>FastAPI</code></p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## Experience
+
+| When | Role | Company | Stack |
+| :-- | :-- | :-- | :-- |
+| Oct 2025 – now | **AI/ML Engineer** | Zymr Systems, Ahmedabad | LLMs · Haystack · REST APIs · CI/CD |
+| Jan 2025 – Oct 2025 | **Software Engineer, LLM** | Datasetsmith, Vadodara | LangChain · FAISS · Embeddings · FastAPI |
+| Aug 2024 – Dec 2024 | **Full-stack Engineer** | Pavans Group, Vadodara | Node.js · React · Next.js · MongoDB |
+| Aug 2022 – Nov 2023 | **Software Engineer, part-time** | Anant Soft Computing, Vadodara | React · Django REST · XML |
+
+<br />
+
+## GitHub activity
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=unobhautik&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0d0d14&title_color=c4b5fd&icon_color=818cf8&text_color=6b6b9a&ring_color=7c3aed" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=unobhautik&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d0d14&title_color=c4b5fd&text_color=6b6b9a&langs_count=8" />
+<img src="https://streak-stats.demolab.com?user=unobhautik&hide_border=true&background=121211&ring=FF4D00&fire=FF4D00&currStreakLabel=FAFAF7&sideLabels=A8A59D&dates=5B5954&currStreakNum=FAFAF7&sideNums=FAFAF7&stroke=2A2A28" alt="GitHub streak" width="560" />
 
 </div>
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=unobhautik&theme=midnight-purple&hide_border=true&background=0d0d14&ring=7c3aed&fire=c4b5fd&currStreakLabel=818cf8)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## `> cat ./experience.log`
-
-```
-[2025-10 → present]  AI/ML Engineer      @ Zymr Systems, Ahmedabad
-                     LLMs · Haystack · REST APIs · CI/CD · Agile
-
-[2025-01 → 2025-10]  SWE – LLM Dev       @ Datasetsmith.com, Vadodara
-                     LangChain · FAISS · Embeddings · FastAPI · Annotation
-
-[2024-08 → 2024-12]  SWE Full Stack       @ Pavans Group, Vadodara
-                     Node.js · React/Next.js · MongoDB
-
-[2022-08 → 2023-11]  SWE Part-Time        @ Anant Soft Computing, Vadodara
-                     React · Django REST · XML integration
-```
-
----
+<br />
 
 <div align="center">
 
-### `// Let's build something that matters`
+**Have something worth building?** &nbsp;[Visit my portfolio](https://bhautik-ai.vercel.app) &nbsp;·&nbsp; [Email me](mailto:bhautik1980@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/→_View_Portfolio-7c3aed?style=for-the-badge&logoColor=white)](https://bhautik-prajapati-portfolio.vercel.app/)
-[![Email](https://img.shields.io/badge/→_Drop_an_Email-1d4ed8?style=for-the-badge&logoColor=white)](mailto:bhautik1980@gmail.com)
-[![Resume](https://img.shields.io/badge/→_View_Resume-15803d?style=for-the-badge&logoColor=white)](https://drive.google.com/file/d/1JpUFCE9REhS9xg2j1-57u-ycMo0bpBxS/view?usp=sharing)
-
----
-
-*`"I code websites by day and turn coffee into deployed models by night ☕🤖"`*
+<img src="https://komarev.com/ghpvc/?username=unobhautik&color=121211&style=flat-square&label=profile+views" alt="Profile views" />
 
 </div>
