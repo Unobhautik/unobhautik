@@ -6,7 +6,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=FF4D00&center=true&vCenter=true&width=620&lines=AI+Engineer+%40+Zymr+Systems;RAG+pipelines+%C2%B7+Agentic+workflows+%C2%B7+LLM+apps;Python+%C2%B7+FastAPI+%C2%B7+LangChain+%C2%B7+Haystack;Shipping+AI+that+people+actually+use." alt="AI Engineer at Zymr Systems. RAG pipelines, agentic workflows, LLM apps." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=FF4D00&center=true&vCenter=true&width=640&lines=AI+Engineer+%40+ProductSquads;Agentic+AI+%C2%B7+GenAI+%C2%B7+RAG+systems;LangGraph+%C2%B7+Claude+Agent+SDK+%C2%B7+MCP+%C2%B7+Langfuse;From+first+prototype+to+a+tested%2C+reliable+service." alt="AI Engineer at ProductSquads. Agentic AI, GenAI and RAG systems." />
 
 <br /><br />
 
@@ -18,15 +18,15 @@
 
 ## About me
 
-I'm an AI engineer in Ahmedabad, India. For the past 2+ years I've built LLM systems that run in production: retrieval pipelines, multi-agent workflows, and the APIs and interfaces around them.
+I'm an AI engineer in Ahmedabad, India, with 3+ years in software and 2+ years building LLM applications and agentic systems. I like taking an AI feature from first prototype to a tested, reliable service, and working with product and engineering teams so it actually gets used.
 
 ```python
 class Bhautik:
-    role        = "AI Engineer @ Zymr Systems"
-    location    = "Ahmedabad, India"
-    focus       = ["RAG pipelines", "Agentic workflows", "LLM integration"]
-    currently   = "Building multi-agent orchestration systems"
-    ask_me      = "Retrieval quality, evals, and getting LLMs into production"
+    role      = "AI Engineer @ ProductSquads"
+    location  = "Ahmedabad, India"
+    focus     = ["Agentic AI", "RAG pipelines", "LLM evals", "Observability"]
+    currently = "Building agents with Claude Agent SDK, MCP and Langfuse"
+    education = "B.Tech Computer Science, GSFC University (2025)"
 ```
 
 <br />
@@ -35,67 +35,80 @@ class Bhautik:
 
 <table>
   <tr>
-    <td width="170"><b>LLMs</b></td>
+    <td width="170"><b>GenAI &amp; agents</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Llama_3-121211?style=flat-square&logo=meta&logoColor=FF4D00" alt="Llama 3" />
-      <img src="https://img.shields.io/badge/Mistral_7B-121211?style=flat-square&logo=mistralai&logoColor=FF4D00" alt="Mistral 7B" />
-      <img src="https://img.shields.io/badge/Claude-121211?style=flat-square&logo=anthropic&logoColor=FF4D00" alt="Claude" />
-      <img src="https://img.shields.io/badge/OpenAI-121211?style=flat-square&logo=openai&logoColor=FF4D00" alt="OpenAI" />
-      <img src="https://img.shields.io/badge/Azure_OpenAI-121211?style=flat-square&logo=microsoftazure&logoColor=FF4D00" alt="Azure OpenAI" />
+      <img src="https://img.shields.io/badge/LangGraph-121211?style=flat-square&logo=langgraph&logoColor=FF4D00" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/LangChain-121211?style=flat-square&logo=langchain&logoColor=FF4D00" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Claude_Agent_SDK-121211?style=flat-square&logo=anthropic&logoColor=FF4D00" alt="Claude Agent SDK" />
+      <img src="https://img.shields.io/badge/CrewAI-121211?style=flat-square&logo=crewai&logoColor=FF4D00" alt="CrewAI" />
+      <img src="https://img.shields.io/badge/Agno_AI-121211?style=flat-square" alt="Agno AI" />
+      <img src="https://img.shields.io/badge/MCP-121211?style=flat-square" alt="MCP" />
+      <img src="https://img.shields.io/badge/A2A-121211?style=flat-square" alt="A2A" />
+      <img src="https://img.shields.io/badge/Claude_API-121211?style=flat-square&logo=anthropic&logoColor=FF4D00" alt="Claude API" />
+      <img src="https://img.shields.io/badge/OpenAI_API-121211?style=flat-square" alt="OpenAI API" />
     </td>
   </tr>
   <tr>
-    <td><b>RAG &amp; agents</b></td>
+    <td><b>ML &amp; evals</b></td>
     <td>
-      <img src="https://img.shields.io/badge/LangChain-121211?style=flat-square&logo=langchain&logoColor=FF4D00" alt="LangChain" />
-      <img src="https://img.shields.io/badge/Haystack-121211?style=flat-square" alt="Haystack" />
-      <img src="https://img.shields.io/badge/Agno_AI-121211?style=flat-square" alt="Agno AI" />
-      <img src="https://img.shields.io/badge/FAISS-121211?style=flat-square&logo=meta&logoColor=FF4D00" alt="FAISS" />
-      <img src="https://img.shields.io/badge/Pinecone-121211?style=flat-square" alt="Pinecone" />
-      <img src="https://img.shields.io/badge/spaCy-121211?style=flat-square&logo=spacy&logoColor=FF4D00" alt="spaCy" />
+      <img src="https://img.shields.io/badge/scikit--learn-121211?style=flat-square&logo=scikitlearn&logoColor=FF4D00" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/XGBoost-121211?style=flat-square" alt="XGBoost" />
+      <img src="https://img.shields.io/badge/LightGBM-121211?style=flat-square" alt="LightGBM" />
+      <img src="https://img.shields.io/badge/Optuna-121211?style=flat-square" alt="Optuna" />
+      <img src="https://img.shields.io/badge/Pandas-121211?style=flat-square&logo=pandas&logoColor=FF4D00" alt="Pandas" />
+      <img src="https://img.shields.io/badge/NumPy-121211?style=flat-square&logo=numpy&logoColor=FF4D00" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Langfuse-121211?style=flat-square" alt="Langfuse" />
     </td>
+  </tr>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,typescript,javascript,cs&theme=dark" alt="Python, TypeScript, JavaScript, C#" /></td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,fastapi,django,nodejs&theme=dark" alt="Python, FastAPI, Django, Node.js" /></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,django,dotnet,nodejs,express&theme=dark" alt="FastAPI, Django, .NET, Node.js, Express" /></td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,supabase,firebase&theme=dark" alt="PostgreSQL, MongoDB, SQLite, Supabase, Firebase" />&nbsp;<img src="https://img.shields.io/badge/SQL_Server-121211?style=flat-square" alt="SQL Server" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,git,vercel&theme=dark" alt="AWS, Azure, GCP, Docker, Git, Vercel" /></td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux&theme=dark" alt="React, Next.js, Tailwind CSS, Redux" /></td>
-  </tr>
-  <tr>
-    <td><b>Cloud &amp; infra</b></td>
-    <td><img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker&theme=dark" alt="Azure, AWS, GCP, Docker" /></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=dark" alt="React, Next.js, Redux, Tailwind CSS" /></td>
   </tr>
 </table>
 
 <br />
 
-## Selected projects
+## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Multi-agent travel planner</h3>
-      <p>Specialised agents for places, itineraries, flights and hotels, built on Agno AI. Llama 3 and Mistral 7B act as cheaper fallback models.</p>
-      <p><code>Python</code> <code>Agno AI</code> <code>LangChain</code> <code>FastAPI</code></p>
+      <h3>Pipeline failure agent</h3>
+      <p>An AI agent that explains why data pipeline runs fail. Tested on 30 past failures, it got 29 right. Built with read-only MCP tools for SQL Server and AWS.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Claude Agent SDK</code> <code>MCP</code> <code>Langfuse</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Document Q&amp;A system</h3>
-      <p>XML ingestion, spaCy pre-processing, FAISS embeddings and Haystack retrieval, served as real-time semantic search over FastAPI.</p>
-      <p><code>Haystack</code> <code>spaCy</code> <code>FAISS</code> <code>FastAPI</code></p>
+      <h3>Multi-agent travel planner</h3>
+      <p>A hierarchical system of agents for places, itineraries, flights and hotels. An orchestrator routes tasks by user intent, with self-reflection loops to check output quality.</p>
+      <p><code>Python</code> <code>Agno AI</code> <code>LangGraph</code> <code>LLMs</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Basketball outcome predictor</h3>
-      <p>XGBoost trained on historical NBA data and tuned with Optuna, deployed as a FastAPI endpoint for real-time predictions.</p>
-      <p><code>XGBoost</code> <code>Optuna</code> <code>FastAPI</code> <code>Python</code></p>
+      <p>XGBoost tuned with Optuna, from feature engineering through evaluation, serving real-time predictions through a FastAPI endpoint.</p>
+      <p><code>Python</code> <code>XGBoost</code> <code>Optuna</code> <code>FastAPI</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Speech intent recognition</h3>
-      <p>Real-time voice command classification: audio feature extraction plus NLP to pull intent out of unstructured speech.</p>
-      <p><code>Python</code> <code>Audio ML</code> <code>NLP</code> <code>FastAPI</code></p>
+      <h3>Meal suggestion system</h3>
+      <p>A recommendation system with a scikit-learn pipeline, a FastAPI backend, a Streamlit frontend and accuracy metrics.</p>
+      <p><code>Python</code> <code>scikit-learn</code> <code>FastAPI</code> <code>Streamlit</code></p>
     </td>
   </tr>
 </table>
@@ -106,10 +119,11 @@ class Bhautik:
 
 | When | Role | Company | Stack |
 | :-- | :-- | :-- | :-- |
-| Oct 2025 – now | **AI/ML Engineer** | Zymr Systems, Ahmedabad | LLMs · Haystack · REST APIs · CI/CD |
-| Jan 2025 – Oct 2025 | **Software Engineer, LLM** | Datasetsmith, Vadodara | LangChain · FAISS · Embeddings · FastAPI |
-| Aug 2024 – Dec 2024 | **Full-stack Engineer** | Pavans Group, Vadodara | Node.js · React · Next.js · MongoDB |
-| Aug 2022 – Nov 2023 | **Software Engineer, part-time** | Anant Soft Computing, Vadodara | React · Django REST · XML |
+| Jun 2026 – now | **AI Engineer** | ProductSquads, Ahmedabad (remote) | Claude Agent SDK · MCP · Langfuse · .NET 10 |
+| Oct 2025 – Jun 2026 | **AI/ML Engineer** | Zymr Systems, Ahmedabad | ML models · REST APIs · Observability · CI/CD |
+| Jan 2025 – Oct 2025 | **AI / MERN Stack Developer** | Datasetsmith, Vadodara | LangChain · ReAct agents · React · Redux |
+| Aug 2024 – Dec 2024 | **MERN Stack Developer** | Pavans Group, Vadodara | React · Next.js · Node.js · MongoDB |
+| Aug 2022 – Nov 2023 | **Full Stack Developer, part-time** | Anant Soft Computing, Vadodara | React · Django |
 
 <br />
 
